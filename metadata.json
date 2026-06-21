@@ -1,0 +1,6 @@
+{
+  "name": "Smart Employee Meal Wallet Management System",
+  "description": "A secure digital meal wallet, QR-based meal verification, budget management, and audit tracking system for modern government enterprises with support for Amharic, English, and Afaan Oromo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
